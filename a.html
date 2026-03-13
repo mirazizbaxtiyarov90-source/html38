@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            overflow: hidden;
+        }
+.yol{
+width: 100px;
+height: 0px;
+position: absolute;
+border-bottom:1000px solid black ;
+margin-top: 700px;
+animation-name:tog;
+animation-duration: 9s;
+position: absolute;
+animation-iteration-count: infinite;
+margin-left: -900px;
+animation-timing-function: linear;
+}
+.yol2{
+width: 100px;
+height: 500px;
+position: absolute;
+background-color: black;
+margin-top: 400px;
+animation-name:tog;
+animation-duration: 6s;
+position: absolute;
+animation-iteration-count: infinite;
+margin-left: -900px;
+animation-timing-function: linear;
+}
+.yol3{
+    width: 100px;
+height: 0px;
+position: absolute;
+border-bottom:1000px solid black ;
+animation-name:tog;
+animation-duration: 4s;
+position: absolute;
+animation-iteration-count: infinite;
+margin-left: -900px;
+animation-timing-function: linear;
+}
+.qush {
+ height: 40px;   
+width: 100px;
+background-color: green;
+margin-left: 700px;
+margin-top: 700px;
+transition: 1s;
+position: absolute;
+}
+@keyframes tog{
+100%{
+margin-left: 1800px;
+}
+
+
+}
+
+
+    </style>
+</head>
+<body>
+<div class="yol"></div>
+<div class="yol2"></div>
+<div class="yol3"></div>
+<div class="qush"></div>
+</body>
+
+<script>
+    document.onkeydown = function (even) {
+        let kochish = 350
+        if (event.key == 'ArrowLeft') {
+            let car = document.getElementsByClassName('qush')[0]
+            car.style.marginLeft = '150px'
+        }
+        if (event.key == "ArrowRight") {
+            let car = document.getElementsByClassName('qush')[0]
+            car.style.marginLeft = '1500px'
+
+        }
+
+        if (event.key == "ArrowDown") {
+            let car = document.getElementsByClassName('qush')[0]
+            car.style.marginTop = '1500px'
+
+        }
+        if (event.key == "ArrowUp") {
+            let car = document.getElementsByClassName('qush')[0]
+            car.style.marginTop = '-10px'
+    }
+
+    }
+
+</script>
+</html>
